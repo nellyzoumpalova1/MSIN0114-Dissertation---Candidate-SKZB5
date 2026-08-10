@@ -31,7 +31,7 @@ for only ~100 properties. From it, three physically-grounded metrics are derived
 | **Heating rate** | `1.1` EDA, `1.4` pipeline, `1.5` validation | Linear warm-up rate (°C/hr) fitted to heating-on windows |
 | **Heating use** | `1.6` EDA, `1.7` pipeline | Mean daily heating hours on cold, occupied days, from the daily-aggregate dataset (7,984 properties) |
 
-### 2. Approximations of Metrics — extending k and heating rate portfolio-wide
+### 2. Approximations of Metrics; extending k and heating rate portfolio-wide
 
 Telemetry only covers ~100 properties, but daily aggregate data covers the full portfolio
 (7,984 properties). This stage (`2.1` EDA, `2.2` pipeline, `2.3` validation) derives
